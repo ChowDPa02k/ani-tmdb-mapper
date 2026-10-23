@@ -814,6 +814,12 @@
       "tmdb_season": 1,
       "ani_category": "918aeccb-1332-5720-a779-55a8a13d1845",
       "_note": "冰川京子經典漫畫首次TV動畫化(Studio DEEN, 35週年紀念, TOKYO MX). TMDB S1=24ep(finale 2027-03-15), S01E01 air_date 2026-10-05 vs ANi ep01 pub 2026-10-04 (提前1天配信), S01E02 air 2026-10-12 vs ANi ep02 pub 2026-10-11 對齊. offset 0. 歷史上曾被腳本 exact movie match 誤跳過6次, 2026-10-14 確認為正式週更TV動畫, 解除誤判"
+    },
+    "赤河戀影": {
+      "tmdb_id": 314054,
+      "tmdb_season": 1,
+      "ani_category": "0bff43be-bb17-51c8-8d2e-e9a4f259478c",
+      "_note": "TMDB名稱: 天は赤い河のほとり (篠原千繪漫畫首次TV動畫化, 龍之子製作, 日本テレビ, 2026-07-08 首播, 週三 01:35 JST, 全24話預定). TMDB 僅 S1=24ep 單季 1:1 連續編號, S01E16 air_date 2026-10-21 對應 ANi ep16 pub 2026-10-21 01:30 GMT+8. ANi 於 2026-10-20 一次性補齊 ep01-07 + ep16 (Baha 上架晚於地上波, 非總集篇). offset 0"
     }
   },
   "_skipped_movies": [
